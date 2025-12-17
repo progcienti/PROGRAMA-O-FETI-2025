@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FETI 2025 | Feira de Tecnologia e Inovação</title>
+
+  <style>
+    :root{
+      --primary:#0a1a2f;
+      --secondary:#0ef1c3;
+      --accent:#1f4fd8;
+      --bg:#f4f7fb;
+      --card:#ffffff;
+      --text:#1a1a1a;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body{
+      background:var(--bg);
+      color:var(--text);
+    }
+
+    header{
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      color:#fff;
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    header p{
+      max-width:900px;
+      margin:0 auto;
+      font-size:1.1rem;
+      opacity:.95;
+    }
+
+    section{
+      padding:60px 8%;
+    }
+
+    h2{
+      color:var(--primary);
+      margin-bottom:30px;
+      font-size:2.2rem;
+    }
+
+    .about{
+      background:var(--card);
+      border-radius:22px;
+      padding:40px;
+      box-shadow:0 12px 30px rgba(0,0,0,.1);
+      line-height:1.7;
+      font-size:1.05rem;
+    }
+
+    /* LOCALIZAÇÃO */
+    .location-box{
+      display:flex;
+      flex-wrap:wrap;
+      gap:40px;
+      align-items:center;
+      justify-content:space-between;
+    }
+
+    .location-text{
+      flex:1;
+      min-width:280px;
+    }
+
+    .logos-area{
+      display:flex;
+      gap:25px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    .logo-box{
+      width:160px;
+      height:160px;
+      background:#fff;
+      border-radius:20px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow:0 10px 25px rgba(0,0,0,.15);
+      transition:.3s;
+    }
+
+    .logo-box:hover{
+      transform:translateY(-6px);
+    }
+
+    .logo-box img{
+      width:85%;
+      height:85%;
+      object-fit:contain;
+    }
+
+    .map-box{
+      margin-top:35px;
+      border-radius:22px;
+      overflow:hidden;
+      box-shadow:0 12px 30px rgba(0,0,0,.18);
+    }
+
+    .map-box iframe{
+      width:100%;
+      height:320px;
+      border:0;
+    }
+
+    /* ATIVIDADES */
+    .tabs{
+      display:flex;
+      gap:20px;
+      margin-bottom:30px;
+      flex-wrap:wrap;
+    }
+
+    .tab{
+      padding:12px 28px;
+      border:none;
+      border-radius:25px;
+      background:#eaeaea;
+      cursor:pointer;
+      font-weight:bold;
+      font-size:1rem;
+    }
+
+    .tab.active{
+      background:var(--accent);
+      color:#fff;
+    }
+
+    .activities{
+      display:none;
+    }
+
+    .activities.active{
+      display:block;
+    }
+
+    .activity-item{
+      background:#fff;
+      border-radius:16px;
+      padding:18px 22px;
+      margin-bottom:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,.1);
+      cursor:pointer;
+      transition:.2s;
+    }
+
+    .activity-item:hover{
+      transform:scale(1.01);
+    }
+
+    .activity-header{
+      display:flex;
+      justify-content:space-between;
+      font-size:1.05rem;
+      font-weight:600;
+      gap:15px;
+    }
+
+    .time{
+      color:var(--accent);
+      white-space:nowrap;
+    }
+
+    .activity-details{
+      display:none;
+      margin-top:12px;
+      font-size:.95rem;
+      line-height:1.6;
+      color:#333;
+    }
+
+    .activity-item.open .activity-details{
+      display:block;
+    }
+
+    footer{
+      background:var(--primary);
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      margin-top:40px;
+    }
+
+    @media(max-width:600px){
+      header h1{font-size:2.2rem;}
+      h2{font-size:1.8rem;}
+    }
+
+
+    .btn-link{
+  display:inline-block;
+  margin-top:10px;
+  padding:12px 22px;
+  background:#1f4fd8;
+  color:#fff;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.3s;
+}
+
+.btn-link:hover{
+  background:#0a1a2f;
+  transform:scale(1.05);
+}
+
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>FETI 2025</h1>
+  <p>
+    Feira de Tecnologia e Inovação – IFAC Campus Sena Madureira<br>
+    19 e 20 de Dezembro de 2025
+  </p>
+</header>
+
+<section>
+  <h2>Local do Evento</h2>
+
+  <div class="about location-box">
+    <div class="location-text">
+      <p>
+        A <strong>FETI 2025</strong> será realizada no
+        <strong>Instituto Federal do Acre (IFAC)</strong> –
+        <strong>Campus Sena Madureira</strong>, em um ambiente voltado
+        à educação, inovação e desenvolvimento tecnológico.
+      </p>
+      <br>
+      <p>
+        O campus dispõe de salas, laboratórios e espaços adequados para
+        palestras, oficinas, exposições e competições, garantindo
+        acessibilidade, conforto e segurança ao público.
+      </p>
+    </div>
+
+    <div class="logos-area">
+      <div class="logo-box">
+        <img src="logo ifac.png" alt="Logo IFAC">
+      </div>
+      <div class="logo-box">
+        <img src="logo feti 2025.jpg" alt="Logo FETI 2025">
+      </div>
+    </div>
+  </div>
+
+  <div class="map-box">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4321.930138630522!2d-68.67876955004198!3d-9.081198503919895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9181703a7fe88fe1%3A0x5acd313448ebf8fa!2sIFAC%20-%20Campus%20Sena%20Madureira!5e1!3m2!1spt-BR!2sbr!4v1765935392238!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<section>
+  <h2>Sobre o Projeto</h2>
+  <div class="about">
+    <p>
+      A <strong>FETI 2025</strong> é uma ação de extensão do IFAC – Campus
+      Sena Madureira, voltada para estudantes, entusiastas de tecnologia
+      da informação e para toda a comunidade externa.
+    </p>
+    <br>
+    <p>
+      O evento reúne <strong>palestras, oficinas práticas, mostras
+      tecnológicas, robótica, informática</strong> e
+      <strong>competições de e-jogos</strong>, promovendo inovação,
+      aprendizado e integração entre ensino, pesquisa e extensão.
+    </p>
+  </div>
+</section>
+
+<section>
+
+    <section>
+  <h2>Inscrições</h2>
+
+  <div class="about" style="display:flex;gap:30px;flex-wrap:wrap;justify-content:center;text-align:center;">
+    
+    <div class="activity-item" style="max-width:320px;">
+      <h3>📌 Inscrição na FETI 2025</h3>
+      <p style="margin:15px 0;">
+        Garanta sua participação na Feira de Tecnologia e Inovação do IFAC.
+      </p>
+      <a href="https://eventos.ifac.edu.br/evento/vi-feira-de-tecnologia-da-informacao-do-ifaccampus-sena-madureira-feti-2025-2/" target="_blank" class="btn-link">
+        Acessar site do evento (IFAC)
+      </a>
+    </div>
+
+    <div class="activity-item" style="max-width:320px;">
+      <h3>🎮 Inscrição nos E-Jogos</h3>
+      <p style="margin:15px 0;">
+        Inscreva sua equipe para competir nos jogos eletrônicos da FETI 2025.
+      </p>
+      <a href="https://linktr.ee/feti.csm" target="_blank" class="btn-link">
+        Inscrever-se nos E-Jogos
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+  <h2>Atividades</h2>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showDay('day1', this)">Primeiro Dia – 19/12</button>
+    <button class="tab" onclick="showDay('day2', this)">Segundo Dia – 20/12</button>
+  </div>
+
+  <!-- PRIMEIRO DIA -->
+<div id="day1" class="activities active">
+
+  <h3>🌅 Manhã</h3>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Credenciamento</span>
+      <span class="time">07:00 – 08:30</span>
+    </div>
+    <div class="activity-details">
+      Recepção e credenciamento dos participantes.
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Amostras Maker, Informática e Robótica</span>
+      <span class="time">07:00 – 08:30</span>
+    </div>
+    <div class="activity-details">
+      Exposição de projetos tecnológicos e robóticos.
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Mostra da Evolução dos Jogos</span>
+      <span class="time">07:00 – 08:30</span>
+    </div>
+    <div class="activity-details">
+      Evolução histórica dos jogos ao longo dos anos.
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Sala Temática: Evolução da Tecnologia</span>
+      <span class="time">07:00 – 08:30</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Abertura Oficial</span>
+      <span class="time">08:30</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Palestra 1</span>
+      <span class="time">09:00</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Coffee Break</span>
+      <span class="time">10:00</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Palestra 2</span>
+      <span class="time">10:20</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Intervalo para Almoço</span>
+      <span class="time">11:20</span>
+    </div>
+  </div>
+
+  <h3 style="margin-top:35px;">🌇 Tarde</h3>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Amostras Maker, Informática e Robótica</span>
+      <span class="time">13:00 – 14:30</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Mostra da Evolução dos Jogos</span>
+      <span class="time">13:00 – 14:30</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Sala Temática: Evolução da Tecnologia</span>
+      <span class="time">13:00 – 14:30</span>
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Oficina – Seu Primeiro Site com IA</span>
+      <span class="time">13:30 – 15:00</span>
+    </div>
+    <div class="activity-details">
+      Marcos Victor e equipe.
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Oficina – Criação de Jogos no Game Maker</span>
+      <span class="time">13:30 – 15:00</span>
+    </div>
+    <div class="activity-details">
+      Mateus e equipe – Lab 2.
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Oficina – Clipagem de Cabos</span>
+      <span class="time">14:30 – 15:30</span>
+    </div>
+    <div class="activity-details">
+      Ronnie Mancuzo e equipe (ADS).
+    </div>
+  </div>
+
+  <div class="activity-item" onclick="toggleDetails(this)">
+    <div class="activity-header">
+      <span>Oficina – Prototipagem com Arduino</span>
+      <span class="time">14:30 – 15:30</span>
+    </div>
+    <div class="activity-details">
+      João Augusto e equipe.
+    </div>
+  </div>
+
+  <div class="activity-item">
+    <div class="activity-header">
+      <span>Coffee Break</span>
+      <span class="time">15:30</span>
+    </div>
+  </div>
+
+  <div class="activity-item">
+    <div class="activity-header">
+      <span>E-Jogos</span>
+      <span class="time">15:50 – 18:00</span>
+    </div>
+  </div>
+
+  <div class="activity-item">
+    <div class="activity-header">
+      <span>Encerramento do Primeiro Dia</span>
+      <span class="time">18:00</span>
+    </div>
+  </div>
+
+</div>
+
+
+  <!-- SEGUNDO DIA -->
+ <div id="day2" class="activities">
+
+  <h3>🌅 Manhã</h3>
+
+  <div class="activity-item">
+    <div class="activity-header">
+      <span>Finais dos E-Jogos</span>
+      <span class="time">08:30 – 11:30</span>
+    </div>
+  </div>
+
+  <div class="activity-item">
+    <div class="activity-header">
+      <span>Premiações</span>
+      <span class="time">11:30 – 12:00</span>
+    </div>
+  </div>
+
+  <div class="activity-item">
+    <div class="activity-header">
+      <span>Encerramento da FETI 2025</span>
+      <span class="time">12:00</span>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+<footer>
+  <p>© 2025 – FETI | IFAC Campus Sena Madureira</p>
+</footer>
+
+<script>
+function toggleDetails(el){
+  el.classList.toggle('open');
+}
+
+function showDay(day, btn){
+  document.querySelectorAll('.activities').forEach(d=>d.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(day).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
